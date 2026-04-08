@@ -1,5 +1,3 @@
-<php
+<?php
 
-echo "Hellow";
-
->
+echo "Hello";
